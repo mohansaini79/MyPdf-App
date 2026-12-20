@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="160dp"
+    android:viewportWidth="320"
+    android:viewportHeight="160">
+    <!-- Warm Ivory & Soft Peach container background -->
+    <path
+        android:fillColor="#FFF5EE"
+        android:pathData="M16,0 L304,0 C312.8,0 320,7.2 320,16 L320,144 C320,152.8 312.8,160 304,160 L16,160 C7.2,160 0,152.8 0,144 L0,16 C0,7.2 7.2,0 16,0 Z" />
+    <!-- Subtle decorative peach & lavender circles -->
+    <path
+        android:fillColor="#FFE5D9"
+        android:pathData="M65,80 m-52,0 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0" />
+    <path
+        android:fillColor="#F3E8FF"
+        android:pathData="M255,80 m-56,0 a56,56 0 1,0 112,0 a56,56 0 1,0 -112,0" />
+    <!-- Left Photo Frame Card 1 -->
+    <path
+        android:fillColor="#FFD8C7"
+        android:pathData="M34,42 L102,42 C106.4,42 110,45.6 110,50 L110,118 C110,122.4 118.4,126 102,126 L34,126 C29.6,126 26,122.4 26,118 L26,50 C26,45.6 29.6,42 34,42 Z" />
+    <!-- Left Photo Frame Card 2 (Front) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#F47768"
+        android:strokeWidth="2"
+        android:pathData="M44,32 L114,32 C118.4,32 122,35.6 122,40 L122,110 C122,114.4 118.4,118 114,118 L44,118 C39.6,118 36,114.4 36,110 L36,40 C36,35.6 39.6,32 44,32 Z" />
+    <!-- Photo canvas inside Left Card -->
+    <path
+        android:fillColor="#FFF5EE"
+        android:pathData="M44,40 L114,40 L114,94 L44,94 Z" />
+    <!-- Sun & Mountains in Photo -->
+    <path
+        android:fillColor="#F47768"
+        android:pathData="M62,56 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0" />
+    <path
+        android:fillColor="#71358F"
+        android:pathData="M48,94 L68,66 L84,84 L96,72 L110,94 Z" />
+    <!-- Resolution Pill on Photo Card -->
+    <path
+        android:fillColor="#FFE5D9"
+        android:pathData="M46,101 L92,101 L92,109 L46,109 Z" />
+
+    <!-- Center Flow Arrow Badge -->
+    <path
+        android:fillColor="#E95C83"
+        android:pathData="M160,78 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M151,78 L165,78 M160,71 L168,78 L160,85"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Right High-Res PDF Document -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#71358F"
+        android:strokeWidth="2.5"
+        android:pathData="M210,24 L264,24 L284,44 L284,128 C284,132.4 280.4,136 276,136 L210,136 C205.6,136 202,132.4 202,128 L202,32 C202,27.6 205.6,24 210,24 Z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#FFE5D9"
+        android:pathData="M264,24 L264,44 L284,44 Z" />
+    <!-- Embedded crisp image inside PDF -->
+    <path
+        android:fillColor="#F47768"
+        android:pathData="M214,48 L272,48 L272,88 L214,88 Z" />
+    <path
+        android:fillColor="#FFE5D9"
+        android:pathData="M228,60 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M220,88 L236,66 L248,80 L256,70 L268,88 Z" />
+    <!-- Crisp PDF text lines & 300 DPI badge -->
+    <path
+        android:fillColor="#202033"
+        android:pathData="M214,96 L266,96 L266,101 L214,101 Z" />
+    <path
+        android:fillColor="#77727C"
+        android:pathData="M214,107 L254,107 L254,111 L214,111 Z" />
+    <path
+        android:fillColor="#71358F"
+        android:pathData="M214,117 L246,117 L246,126 L214,126 Z" />
+</vector>

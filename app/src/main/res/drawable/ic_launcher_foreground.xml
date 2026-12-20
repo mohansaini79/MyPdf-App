@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back stacked photo card in warm soft peach-rose -->
+    <path
+        android:fillColor="#FFC4B8"
+        android:pathData="M30,30 L58,30 C61.3,30 64,32.7 64,36 L64,66 C64,69.3 61.3,72 58,72 L30,72 C26.7,72 24,69.3 24,66 L24,36 C24,32.7 26.7,30 30,30 Z" />
+    <!-- Front crisp PDF document page with folded corner -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,26 L64,26 L78,40 L78,76 C78,79.3 75.3,82 72,82 L40,82 C36.7,82 34,79.3 34,76 L34,32 C34,28.7 36.7,26 40,26 Z" />
+    <!-- Folded corner accent in soft peach -->
+    <path
+        android:fillColor="#FFE3D8"
+        android:pathData="M64,26 L64,40 L78,40 Z" />
+    <!-- Warm Coral sun inside the PDF page representing Image-to-PDF Studio -->
+    <path
+        android:fillColor="#F47768"
+        android:pathData="M48,47 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Deep Plum mountain landscape inside the PDF page -->
+    <path
+        android:fillColor="#71358F"
+        android:pathData="M41,69 L51,55 L58,64 L63,58 L71,69 Z" />
+    <!-- Crisp Soft Rose document bar at bottom -->
+    <path
+        android:fillColor="#E95C83"
+        android:pathData="M42,73 L70,73 L70,76 L42,76 Z" />
+</vector>

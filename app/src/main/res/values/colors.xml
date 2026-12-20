@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="warm_peach">#FFD3B5</color>
+    <color name="coral_primary">#F47C68</color>
+    <color name="rose_secondary">#E98A9B</color>
+    <color name="plum_deep">#74416F</color>
+    <color name="indigo_primary">#F47C68</color>
+    <color name="indigo_dark">#74416F</color>
+    <color name="surface_bg">#FFF8F1</color>
+    <color name="charcoal_text">#29252D</color>
+    <color name="muted_gray">#827C84</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

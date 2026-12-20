@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">MyPDF</string>
+    <string name="app_subtitle">Your Personal PDF Studio</string>
+    <string name="built_by_prefix">Built by</string>
+    <string name="built_by_author">Mohan Saini</string>
+    <string name="home_headline">Make documents beautiful.</string>
+    <string name="home_subheadline">Convert images into crisp, high-quality PDFs, scan, edit, and compress offline.</string>
+    <string name="action_select_images">Image to PDF</string>
+    <string name="action_create_pdf">Create PDF</string>
+    <string name="action_take_photo">Scan Document</string>
+    <string name="action_browse_files">Browse Files</string>
+    <string name="action_try_sample_images">Load High-Res Sample Images</string>
+    <string name="badge_offline_device">On-Device • Zero Cloud Upload • Full Resolution</string>
+    <string name="section_recent_conversions">Recent Documents</string>
+    <string name="empty_recent_title">No PDFs created yet</string>
+    <string name="empty_recent_subtitle">Tap Create PDF or Scan Document above to create your first crisp, high-quality PDF.</string>
+    <string name="action_open_pdf">Open PDF</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_save_to_device">Save to Device</string>
+    <string name="action_delete_pdf">Delete</string>
+    <string name="action_add_more_images">Add More</string>
+    <string name="action_continue_settings">Continue to Edit</string>
+    <string name="action_preview_pdf">Preview PDF</string>
+    <string name="action_generate_pdf">Generate PDF</string>
+    <string name="action_create_another">Create Another</string>
+    <string name="action_back_to_edit">Back to Edit</string>
+    <string name="action_cancel_conversion">Cancel</string>
+</resources>
